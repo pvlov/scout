@@ -47,7 +47,7 @@ example target:
 gen:
 	mkdir -p {{ OUT_FOLDER }}
 	mkdir -p tmp
-	uv run --script scripts/docenizer-amd64.py -i tmp -o {{ OUT_FOLDER }}/x86_64_instructions.json -d tmp
+	uv run --script scripts/docenize-amd64.py -i tmp -o {{ OUT_FOLDER }}/x86_64_instructions.json -d tmp
 	rm -rf ./tmp
    		
 [confirm]
